@@ -1,0 +1,1143 @@
+{
+  "generated_at_utc": "2026-12-25T01:40:52.889171+00:00",
+  "generated_at_shanghai": "2026-12-25T09:40:52.889171+08:00",
+  "mempool_space": {
+    "fees_recommended": {
+      "fastestFee": 1,
+      "halfHourFee": 1,
+      "hourFee": 1,
+      "economyFee": 1,
+      "minimumFee": 1
+    },
+    "mempool": {
+      "count": 89328,
+      "vsize": 36796015,
+      "total_fee": 5421761,
+      "fee_histogram": [
+        [
+          5.034965,
+          50046
+        ],
+        [
+          3.6506848,
+          50121
+        ],
+        [
+          2.1720116,
+          50102
+        ],
+        [
+          1.3785714,
+          50825
+        ],
+        [
+          1.1134752,
+          50092
+        ],
+        [
+          1.0915589,
+          50754
+        ],
+        [
+          1.0091743,
+          54170
+        ],
+        [
+          1.0,
+          57362
+        ],
+        [
+          0.312,
+          51665
+        ],
+        [
+          0.25092927,
+          65379
+        ],
+        [
+          0.216,
+          52571
+        ],
+        [
+          0.19259259,
+          56533
+        ],
+        [
+          0.18110237,
+          64957
+        ],
+        [
+          0.176,
+          704423
+        ],
+        [
+          0.17231193,
+          52171
+        ],
+        [
+          0.168,
+          1222499
+        ],
+        [
+          0.16508591,
+          52077
+        ],
+        [
+          0.16430596,
+          51739
+        ],
+        [
+          0.16138528,
+          52914
+        ],
+        [
+          0.16093646,
+          68758
+        ],
+        [
+          0.16001798,
+          57642
+        ],
+        [
+          0.16000062,
+          647316
+        ],
+        [
+          0.16,
+          523750
+        ],
+        [
+          0.15008555,
+          59418
+        ],
+        [
+          0.15002629,
+          85437
+        ],
+        [
+          0.15000156,
+          709566
+        ],
+        [
+          0.14083259,
+          237454
+        ],
+        [
+          0.14070797,
+          137860
+        ],
+        [
+          0.14001097,
+          90199
+        ],
+        [
+          0.136,
+          341847
+        ],
+        [
+          0.13214068,
+          191129
+        ],
+        [
+          0.13113664,
+          58570
+        ],
+        [
+          0.1311294,
+          99413
+        ],
+        [
+          0.13112,
+          66563
+        ],
+        [
+          0.13023826,
+          59305
+        ],
+        [
+          0.13012506,
+          115000
+        ],
+        [
+          0.12883893,
+          65376
+        ],
+        [
+          0.12881276,
+          59073
+        ],
+        [
+          0.12879096,
+          59086
+        ],
+        [
+          0.12872995,
+          59105
+        ],
+        [
+          0.1271457,
+          51058
+        ],
+        [
+          0.12598425,
+          639312
+        ],
+        [
+          0.12230216,
+          57782
+        ],
+        [
+          0.12034384,
+          51037
+        ],
+        [
+          0.1200169,
+          56378
+        ],
+        [
+          0.120001815,
+          14698867
+        ],
+        [
+          0.12,
+          388850
+        ],
+        [
+          0.116516165,
+          53308
+        ],
+        [
+          0.11510792,
+          76724
+        ],
+        [
+          0.11258278,
+          52400
+        ],
+        [
+          0.112,
+          429521
+        ],
+        [
+          0.110034205,
+          52999
+        ],
+        [
+          0.10642378,
+          50235
+        ],
+        [
+          0.105354555,
+          52950
+        ],
+        [
+          0.10483871,
+          137460
+        ],
+        [
+          0.104,
+          4869329
+        ],
+        [
+          0.1037037,
+          885473
+        ],
+        [
+          0.10305415,
+          50101
+        ],
+        [
+          0.10218978,
+          186391
+        ],
+        [
+          0.101720236,
+          66032
+        ],
+        [
+          0.10144927,
+          128871
+        ],
+        [
+          0.10106383,
+          1992471
+        ],
+        [
+          0.10099781,
+          50017
+        ],
+        [
+          0.10091425,
+          52918
+        ],
+        [
+          0.10087711,
+          71539
+        ],
+        [
+          0.100583464,
+          56978
+        ],
+        [
+          0.10038168,
+          78247
+        ],
+        [
+          0.10037879,
+          50060
+        ],
+        [
+          0.10034207,
+          53606
+        ],
+        [
+          0.10030746,
+          57502
+        ],
+        [
+          0.10030511,
+          78530
+        ],
+        [
+          0.1003028,
+          68582
+        ],
+        [
+          0.10026892,
+          61771
+        ],
+        [
+          0.10026687,
+          57636
+        ],
+        [
+          0.10026485,
+          60689
+        ],
+        [
+          0.10022866,
+          73460
+        ],
+        [
+          0.10022693,
+          52780
+        ],
+        [
+          0.10020249,
+          54728
+        ],
+        [
+          0.10019084,
+          55843
+        ],
+        [
+          0.10018904,
+          94950
+        ],
+        [
+          0.10018843,
+          67932
+        ],
+        [
+          0.10018695,
+          67933
+        ],
+        [
+          0.100185394,
+          67964
+        ],
+        [
+          0.1001832,
+          66049
+        ],
+        [
+          0.10018097,
+          67967
+        ],
+        [
+          0.10017949,
+          67968
+        ],
+        [
+          0.10017655,
+          68529
+        ],
+        [
+          0.100175075,
+          67971
+        ],
+        [
+          0.1001529,
+          51181
+        ],
+        [
+          0.100151174,
+          81786
+        ],
+        [
+          0.10011642,
+          52157
+        ],
+        [
+          0.1001142,
+          65395
+        ],
+        [
+          0.10011333,
+          60831
+        ],
+        [
+          0.10008046,
+          72644
+        ],
+        [
+          0.1000788,
+          51649
+        ],
+        [
+          0.10007639,
+          57206
+        ],
+        [
+          0.10007582,
+          84246
+        ],
+        [
+          0.10007553,
+          52960
+        ],
+        [
+          0.10005631,
+          83601
+        ],
+        [
+          0.1000478,
+          100021
+        ],
+        [
+          0.10004488,
+          122924
+        ],
+        [
+          0.10003833,
+          65874
+        ],
+        [
+          0.10003804,
+          63006
+        ],
+        [
+          0.10003673,
+          53530
+        ],
+        [
+          0.10002792,
+          58313
+        ],
+        [
+          0.100024134,
+          95296
+        ],
+        [
+          0.10002116,
+          66895
+        ],
+        [
+          0.10001984,
+          65007
+        ],
+        [
+          0.10001939,
+          87533
+        ],
+        [
+          0.100016765,
+          101083
+        ],
+        [
+          0.10001484,
+          67360
+        ],
+        [
+          0.10000532,
+          109484
+        ],
+        [
+          0.10000524,
+          95475
+        ],
+        [
+          0.10000518,
+          96475
+        ],
+        [
+          0.10000511,
+          97855
+        ],
+        [
+          0.10000506,
+          98835
+        ],
+        [
+          0.10000427,
+          93666
+        ],
+        [
+          0.100004196,
+          95316
+        ],
+        [
+          0.10000329,
+          121046
+        ],
+        [
+          0.100003205,
+          93587
+        ],
+        [
+          0.1000032,
+          93747
+        ],
+        [
+          0.100003034,
+          98797
+        ],
+        [
+          0.10000303,
+          99197
+        ],
+        [
+          0.10000301,
+          99497
+        ],
+        [
+          0.10000215,
+          93008
+        ],
+        [
+          0.10000211,
+          94788
+        ],
+        [
+          0.10000206,
+          97278
+        ],
+        [
+          0.10000204,
+          97818
+        ],
+        [
+          0.10000101,
+          99129
+        ],
+        [
+          0.0,
+          28554
+        ]
+      ]
+    },
+    "difficulty_adjustment": {
+      "progressPercent": 85.31746031746032,
+      "difficultyChange": -6.387430567957953,
+      "estimatedRetargetDate": 1798352685352,
+      "remainingBlocks": 296,
+      "remainingTime": 189828352,
+      "previousRetarget": -7.176806430652192,
+      "previousTime": 1797059800,
+      "nextRetargetHeight": 981792,
+      "timeAvg": 641312,
+      "adjustedTimeAvg": 641312,
+      "timeOffset": 0,
+      "expectedBlocks": 1838.4283333333333
+    }
+  },
+  "coinmetrics_community_latest": [
+    {
+      "asset": "eth",
+      "time": "2026-12-15T00:00:00.000000000Z",
+      "AdrActCnt": "794758",
+      "PriceUSD": "1382.48372840444",
+      "TxCnt": "2005077"
+    },
+    {
+      "asset": "eth",
+      "time": "2026-12-16T00:00:00.000000000Z",
+      "AdrActCnt": "812692",
+      "PriceUSD": "1355.27707057861",
+      "TxCnt": "1936460"
+    },
+    {
+      "asset": "eth",
+      "time": "2026-12-17T00:00:00.000000000Z",
+      "AdrActCnt": "682076",
+      "PriceUSD": "1440.95141438925",
+      "TxCnt": "1869038"
+    },
+    {
+      "asset": "eth",
+      "time": "2026-12-18T00:00:00.000000000Z",
+      "AdrActCnt": "812408",
+      "PriceUSD": "1516.31897949153",
+      "TxCnt": "1982350"
+    },
+    {
+      "asset": "eth",
+      "time": "2026-12-19T00:00:00.000000000Z",
+      "AdrActCnt": "762860",
+      "PriceUSD": "1563.20665692577",
+      "TxCnt": "1716412"
+    },
+    {
+      "asset": "eth",
+      "time": "2026-12-20T00:00:00.000000000Z",
+      "AdrActCnt": "657828",
+      "PriceUSD": "1537.49271911163",
+      "TxCnt": "1602608"
+    },
+    {
+      "asset": "eth",
+      "time": "2026-12-21T00:00:00.000000000Z",
+      "AdrActCnt": "788295",
+      "PriceUSD": "1483.32002109001",
+      "TxCnt": "1867871"
+    },
+    {
+      "asset": "eth",
+      "time": "2026-12-22T00:00:00.000000000Z",
+      "AdrActCnt": "709412",
+      "PriceUSD": "1549.24394811806",
+      "TxCnt": "1795418"
+    },
+    {
+      "asset": "eth",
+      "time": "2026-12-23T00:00:00.000000000Z",
+      "AdrActCnt": "690411",
+      "PriceUSD": "1522.58221464056",
+      "TxCnt": "1841910"
+    },
+    {
+      "asset": "eth",
+      "time": "2026-12-24T00:00:00.000000000Z",
+      "AdrActCnt": "684253",
+      "PriceUSD": "1560.81884692285",
+      "TxCnt": null
+    }
+  ],
+  "defillama_hacks_latest_25": [
+    {
+      "date_utc": "2026-12-22",
+      "name": "CoTrader (Bancor LM fund)",
+      "amount_usd": 13976.79,
+      "classification": "Oracle Manipulation",
+      "technique": "Spot Price Manipulation",
+      "chain": [
+        "Ethereum"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-22",
+      "name": "Jasper Vault PPO",
+      "amount_usd": 21000,
+      "classification": "Protocol Logic",
+      "technique": "Unknown",
+      "chain": [
+        "Jasper Vault"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-22",
+      "name": "Paribu",
+      "amount_usd": 13600000,
+      "classification": null,
+      "technique": null,
+      "chain": [
+        "Chiliz"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-22",
+      "name": "Symbiosis",
+      "amount_usd": 124993,
+      "classification": null,
+      "technique": null,
+      "chain": [
+        "TON"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-22",
+      "name": "Evernode",
+      "amount_usd": 48000,
+      "classification": "Frontend & Infrastructure",
+      "technique": "Key Leaked via Infrastructure",
+      "chain": [
+        "Xahau"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-21",
+      "name": "TAC Cross Chain Layer",
+      "amount_usd": 4970000,
+      "classification": null,
+      "technique": null,
+      "chain": [
+        "TAC"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-21",
+      "name": "SynFutures V3",
+      "amount_usd": 610000,
+      "classification": null,
+      "technique": null,
+      "chain": [
+        "Base"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-21",
+      "name": "Reflecto USD (RUSD)",
+      "amount_usd": 50000,
+      "classification": "Oracle Manipulation",
+      "technique": "Spot Price Manipulation",
+      "chain": [
+        "BSC"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-20",
+      "name": "Doge.gay Bridge",
+      "amount_usd": 4900000,
+      "classification": "Bridge & Cross-Chain",
+      "technique": "Unbacked Cross-Chain Mint",
+      "chain": [
+        "Ethereum",
+        "BSC",
+        "Dogecoin"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-20",
+      "name": "Kai Finance",
+      "amount_usd": 448000,
+      "classification": null,
+      "technique": null,
+      "chain": [
+        "Sui"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-20",
+      "name": "DexFi Aggregator",
+      "amount_usd": 1200000,
+      "classification": "Access Control",
+      "technique": "Proxy Upgrade Hijack",
+      "chain": [
+        "Base",
+        "Arbitrum",
+        "Robinhood Chain"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-19",
+      "name": "EVAA Protocol",
+      "amount_usd": 1171793,
+      "classification": null,
+      "technique": null,
+      "chain": [
+        "TON"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-19",
+      "name": "Panoptic V2",
+      "amount_usd": 404500,
+      "classification": "Token & Share Accounting",
+      "technique": "Incorrect Fee Accounting",
+      "chain": [
+        "Ethereum"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-19",
+      "name": "Gate Web3",
+      "amount_usd": 50000,
+      "classification": "Access Control",
+      "technique": "Token Approval Abuse",
+      "chain": [],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-19",
+      "name": "QuipuSwap V3",
+      "amount_usd": null,
+      "classification": null,
+      "technique": null,
+      "chain": [
+        "Tezos"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-19",
+      "name": "GLIF",
+      "amount_usd": null,
+      "classification": "Frontend & Infrastructure",
+      "technique": "Frontend Compromise",
+      "chain": [
+        "Filecoin"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-18",
+      "name": "Auric Network",
+      "amount_usd": null,
+      "classification": "Access Control",
+      "technique": "Improper Access Control",
+      "chain": [
+        "Ethereum"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-18",
+      "name": "stBNB",
+      "amount_usd": 43166,
+      "classification": "Token & Share Accounting",
+      "technique": "Unbacked Mint",
+      "chain": [
+        "BSC"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-18",
+      "name": "TokenWorks",
+      "amount_usd": null,
+      "classification": "Access Control",
+      "technique": "Arbitrary External Call",
+      "chain": [
+        "Ethereum"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-18",
+      "name": "Gala Bridge",
+      "amount_usd": 4630000,
+      "classification": null,
+      "technique": null,
+      "chain": [
+        "Ethereum"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-18",
+      "name": "Supra",
+      "amount_usd": 200000,
+      "classification": null,
+      "technique": null,
+      "chain": [
+        "Supra"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-17",
+      "name": "CosmicSignatureGame",
+      "amount_usd": 17200,
+      "classification": "Protocol Logic",
+      "technique": "Reward Logic Flaw",
+      "chain": [
+        "Arbitrum"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-17",
+      "name": "Telos EVM",
+      "amount_usd": null,
+      "classification": null,
+      "technique": null,
+      "chain": [
+        "Telos"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-17",
+      "name": "Drift Trade",
+      "amount_usd": 540096,
+      "classification": "Protocol Logic",
+      "technique": "Withdrawal Logic Flaw",
+      "chain": [
+        "Solana"
+      ],
+      "source": ""
+    },
+    {
+      "date_utc": "2026-12-17",
+      "name": "Flex",
+      "amount_usd": 1180.53,
+      "classification": "Input Validation",
+      "technique": "Missing Input Validation",
+      "chain": [
+        "Ethereum"
+      ],
+      "source": ""
+    }
+  ],
+  "official_feeds": {
+    "bitcoin_core_releases": [
+      {
+        "title": "v30.6: Bitcoin Core 30.6 final",
+        "link": "https://github.com/bitcoin/bitcoin/releases/tag/v30.6",
+        "published": "2026-12-21T15:04:32Z"
+      },
+      {
+        "title": "v32.2: Bitcoin Core 32.2 final",
+        "link": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2",
+        "published": "2026-12-20T15:20:12Z"
+      },
+      {
+        "title": "v31.4: Bitcoin Core 31.4 final",
+        "link": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4",
+        "published": "2026-12-20T15:29:16Z"
+      },
+      {
+        "title": "v32.2rc1: Bitcoin Core 32.2 release candidate 1",
+        "link": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2rc1",
+        "published": "2026-12-10T19:10:42Z"
+      },
+      {
+        "title": "v31.4rc1: Bitcoin Core 31.4 release candidate 1",
+        "link": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4rc1",
+        "published": "2026-12-10T18:59:44Z"
+      },
+      {
+        "title": "v30.6rc1: Bitcoin Core 30.6 release candidate 1",
+        "link": "https://github.com/bitcoin/bitcoin/releases/tag/v30.6rc1",
+        "published": "2026-12-10T18:46:34Z"
+      }
+    ],
+    "ethereum_foundation_blog": [
+      {
+        "title": "EthBench: how well does AI understand Ethereum?",
+        "link": "https://blog.ethereum.org/en/2026/12/23/ethbench",
+        "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+      },
+      {
+        "title": "Introducing the Ethereum Kernel",
+        "link": "https://blog.ethereum.org/en/2026/12/09/introducing-kernel",
+        "published": "Wed, 09 Dec 2026 00:00:00 GMT"
+      },
+      {
+        "title": "PQAI #2: Cryptographic War Mode",
+        "link": "https://blog.ethereum.org/en/2026/12/08/pqai-2",
+        "published": "Tue, 08 Dec 2026 00:00:00 GMT"
+      },
+      {
+        "title": "A security warning about the BN254 curve",
+        "link": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning",
+        "published": "Sun, 06 Dec 2026 00:00:00 GMT"
+      },
+      {
+        "title": "Glamsterdam Hoodi Testnet Reschedule",
+        "link": "https://blog.ethereum.org/en/2026/12/01/glamsterdam-hoodi-reschedule",
+        "published": "Tue, 01 Dec 2026 00:00:00 GMT"
+      },
+      {
+        "title": "Devcon 8 India Recap: Four Days in Mumbai, and What's Next",
+        "link": "https://blog.ethereum.org/en/2026/11/25/devcon-mumbai-wrap",
+        "published": "Wed, 25 Nov 2026 00:00:00 GMT"
+      },
+      {
+        "title": "PQAI #1: One hash to rule them all — Keccak-256 for Ethereum's post-quantum, post-AI era",
+        "link": "https://blog.ethereum.org/en/2026/11/24/pqai-1",
+        "published": "Tue, 24 Nov 2026 00:00:00 GMT"
+      },
+      {
+        "title": "PQAI #0: Preparing Ethereum for a post-quantum, post-AI world",
+        "link": "https://blog.ethereum.org/en/2026/11/23/pqai-0",
+        "published": "Mon, 23 Nov 2026 00:00:00 GMT"
+      }
+    ],
+    "slowmist_hacked_commits": [],
+    "federal_reserve_press": [
+      {
+        "error": "xml_parse_error: not well-formed (invalid token): line 1, column 1"
+      }
+    ],
+    "sec_press_releases": [
+      {
+        "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+        "link": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+        "published": "Mon, 21 Dec 2026 11:52:41 -0500"
+      },
+      {
+        "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+        "link": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+        "published": "Fri, 18 Dec 2026 16:12:39 -0500"
+      },
+      {
+        "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+        "link": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+        "published": "Fri, 18 Dec 2026 08:50:00 -0500"
+      },
+      {
+        "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+        "link": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+        "published": "Wed, 16 Dec 2026 09:30:24 -0500"
+      },
+      {
+        "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+        "link": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+        "published": "Tue, 15 Dec 2026 13:00:14 -0500"
+      },
+      {
+        "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+        "link": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+        "published": "Mon, 14 Dec 2026 11:45:00 -0500"
+      },
+      {
+        "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+        "link": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+        "published": "Fri, 11 Dec 2026 14:00:00 -0500"
+      },
+      {
+        "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+        "link": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+        "published": "Fri, 11 Dec 2026 12:39:07 -0500"
+      }
+    ],
+    "cftc_press_releases": [
+      {
+        "title": "CFTC Highlights 2026 Accomplishments",
+        "link": "https://www.cftc.gov/PressRoom/PressReleases/9341-26",
+        "published": "Tue, 22 Dec 2026 20:42:53 +0000"
+      },
+      {
+        "title": "CFTC Sues California After State Seeks to Ban Event-Contract Trading on CFTC-Regulated Exchange",
+        "link": "https://www.cftc.gov/PressRoom/PressReleases/9339-26",
+        "published": "Tue, 22 Dec 2026 15:00:17 +0000"
+      },
+      {
+        "title": "CFTC Staff Removes Annual Affirmation Requirement from No-Action Position for Certain Commodity Pool Operators",
+        "link": "https://www.cftc.gov/PressRoom/PressReleases/9338-26",
+        "published": "Thu, 17 Dec 2026 17:50:35 +0000"
+      },
+      {
+        "title": "Joint Readout of CFTC-SEC Examinations Summit with FINRA and NFA",
+        "link": "https://www.cftc.gov/PressRoom/PressReleases/9337-26",
+        "published": "Tue, 15 Dec 2026 18:52:36 +0000"
+      },
+      {
+        "title": "CFTC Announces December 16 Launch Date for Semiweekly Publication of the COT Report",
+        "link": "https://www.cftc.gov/PressRoom/PressReleases/9336-26",
+        "published": "Mon, 14 Dec 2026 15:42:10 +0000"
+      },
+      {
+        "title": "CFTC Staff Extends Temporary No-Action Letter on Capital and Financial Reporting for Certain U.K. Nonbank Swap Dealers",
+        "link": "https://www.cftc.gov/PressRoom/PressReleases/9335-26",
+        "published": "Mon, 07 Dec 2026 21:28:15 +0000"
+      },
+      {
+        "title": "CFTC Approves Final Rule Concerning Event Contracts Involving Enumerated Activities",
+        "link": "https://www.cftc.gov/PressRoom/PressReleases/9334-26",
+        "published": "Fri, 04 Dec 2026 15:07:03 +0000"
+      },
+      {
+        "title": "CFTC Seeks Public Comment on Notice of Proposed Rulemaking Designed to Better Protect Retail Market Participants",
+        "link": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
+        "published": "Thu, 03 Dec 2026 13:57:18 +0000"
+      }
+    ]
+  },
+  "cisa_kev_latest_10": [
+    {
+      "cveID": "CVE-2026-156442",
+      "vendorProject": "Quantum",
+      "product": "CatDV",
+      "dateAdded": "2026-12-23",
+      "shortDescription": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact appli"
+    },
+    {
+      "cveID": "CVE-2026-156441",
+      "vendorProject": "Quantum",
+      "product": "CatDV",
+      "dateAdded": "2026-12-23",
+      "shortDescription": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an admi"
+    },
+    {
+      "cveID": "CVE-2026-125615",
+      "vendorProject": "Six Apart",
+      "product": "Movable Type",
+      "dateAdded": "2026-12-23",
+      "shortDescription": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands"
+    },
+    {
+      "cveID": "CVE-2026-144980",
+      "vendorProject": "Six Apart",
+      "product": "Movable Type",
+      "dateAdded": "2026-12-23",
+      "shortDescription": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list "
+    },
+    {
+      "cveID": "CVE-2026-138442",
+      "vendorProject": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "dateAdded": "2026-12-22",
+      "shortDescription": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to"
+    },
+    {
+      "cveID": "CVE-2026-145459",
+      "vendorProject": "Apple",
+      "product": "iOS and iPadOS",
+      "dateAdded": "2026-12-22",
+      "shortDescription": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execut"
+    },
+    {
+      "cveID": "CVE-2026-152070",
+      "vendorProject": "Acronis",
+      "product": "Acronis Backup",
+      "dateAdded": "2026-12-18",
+      "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation."
+    },
+    {
+      "cveID": "CVE-2026-152079",
+      "vendorProject": "Acronis",
+      "product": "Acronis Backup",
+      "dateAdded": "2026-12-18",
+      "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation."
+    },
+    {
+      "cveID": "CVE-2026-146888",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "dateAdded": "2026-12-18",
+      "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insuff"
+    },
+    {
+      "cveID": "CVE-2026-146879",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "dateAdded": "2026-12-18",
+      "shortDescription": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker t"
+    }
+  ]
+}

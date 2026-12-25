@@ -1,0 +1,399 @@
+{
+  "generated_at_utc": "2026-12-25T01:42:26.827370+00:00",
+  "generated_at_shanghai": "2026-12-25T09:42:26.827370+08:00",
+  "disclaimer": "以下指标完全基于实时抓取的公开市场数据客观计算，仅作量化研究与信号分析参考，不构成任何投资建议或下单指令。",
+  "signals": [
+    {
+      "symbol": "BTCUSDT",
+      "primary_exchange": "bitget",
+      "timeframes": {
+        "1h": {
+          "latest_bar_utc": "2026-12-25T01:00:00+00:00",
+          "close": 49379.9,
+          "ema20": 48654.149643,
+          "ema50": 47860.615357,
+          "rsi14": 66.07,
+          "atr14": 482.154937,
+          "atr_pct": 0.976,
+          "support_20bar": 47508.2,
+          "resistance_20bar": 49948.0,
+          "regime": "bullish_trend"
+        },
+        "4h": {
+          "latest_bar_utc": "2026-12-25T00:00:00+00:00",
+          "close": 49379.8,
+          "ema20": 47524.795388,
+          "ema50": 46851.319779,
+          "rsi14": 64.79,
+          "atr14": 1022.241872,
+          "atr_pct": 2.07,
+          "support_20bar": 44430.0,
+          "resistance_20bar": 49948.0,
+          "regime": "bullish_trend"
+        },
+        "1d": {
+          "latest_bar_utc": "2026-12-25T00:00:00+00:00",
+          "close": 49379.8,
+          "ema20": 48594.862624,
+          "ema50": 55907.060418,
+          "rsi14": 47.77,
+          "atr14": 2773.007754,
+          "atr_pct": 5.616,
+          "support_20bar": 42482.4,
+          "resistance_20bar": 51075.5,
+          "regime": "ranging_or_transition"
+        }
+      },
+      "derivatives": {
+        "total_oi_4exchanges_usd": 9462193211.3,
+        "mean_annualized_funding_pct": 5.67,
+        "funding_crowding": "neutral",
+        "cross_exchange_price_spread_bps": 3.16,
+        "bitget_funding_rate": 6.8e-05
+      }
+    },
+    {
+      "symbol": "ETHUSDT",
+      "primary_exchange": "bitget",
+      "timeframes": {
+        "1h": {
+          "latest_bar_utc": "2026-12-25T01:00:00+00:00",
+          "close": 1563.75,
+          "ema20": 1554.380006,
+          "ema50": 1539.557031,
+          "rsi14": 57.37,
+          "atr14": 15.650754,
+          "atr_pct": 1.001,
+          "support_20bar": 1525.2,
+          "resistance_20bar": 1603.65,
+          "regime": "bullish_trend"
+        },
+        "4h": {
+          "latest_bar_utc": "2026-12-25T00:00:00+00:00",
+          "close": 1563.64,
+          "ema20": 1531.708269,
+          "ema50": 1508.538775,
+          "rsi14": 57.91,
+          "atr14": 35.216383,
+          "atr_pct": 2.252,
+          "support_20bar": 1445.01,
+          "resistance_20bar": 1603.65,
+          "regime": "bullish_trend"
+        },
+        "1d": {
+          "latest_bar_utc": "2026-12-25T00:00:00+00:00",
+          "close": 1563.76,
+          "ema20": 1523.113407,
+          "ema50": 1691.212418,
+          "rsi14": 51.2,
+          "atr14": 93.056118,
+          "atr_pct": 5.951,
+          "support_20bar": 1303.65,
+          "resistance_20bar": 1603.65,
+          "regime": "ranging_or_transition"
+        }
+      },
+      "derivatives": {
+        "total_oi_4exchanges_usd": 4442346703.76,
+        "mean_annualized_funding_pct": 2.87,
+        "funding_crowding": "neutral",
+        "cross_exchange_price_spread_bps": 1.85,
+        "bitget_funding_rate": -4e-06
+      }
+    },
+    {
+      "symbol": "SOLUSDT",
+      "primary_exchange": "bitget",
+      "timeframes": {
+        "1h": {
+          "latest_bar_utc": "2026-12-25T01:00:00+00:00",
+          "close": 61.277,
+          "ema20": 60.520196,
+          "ema50": 59.824885,
+          "rsi14": 62.94,
+          "atr14": 0.62917,
+          "atr_pct": 1.027,
+          "support_20bar": 59.353,
+          "resistance_20bar": 62.238,
+          "regime": "bullish_trend"
+        },
+        "4h": {
+          "latest_bar_utc": "2026-12-25T00:00:00+00:00",
+          "close": 61.277,
+          "ema20": 59.589112,
+          "ema50": 58.867441,
+          "rsi14": 60.21,
+          "atr14": 1.374973,
+          "atr_pct": 2.244,
+          "support_20bar": 56.45,
+          "resistance_20bar": 62.464,
+          "regime": "bullish_trend"
+        },
+        "1d": {
+          "latest_bar_utc": "2026-12-25T00:00:00+00:00",
+          "close": 61.277,
+          "ema20": 60.46421,
+          "ema50": 69.277455,
+          "rsi14": 47.91,
+          "atr14": 3.729552,
+          "atr_pct": 6.086,
+          "support_20bar": 52.936,
+          "resistance_20bar": 63.23,
+          "regime": "ranging_or_transition"
+        }
+      },
+      "derivatives": {
+        "total_oi_4exchanges_usd": 1201448688.07,
+        "mean_annualized_funding_pct": 5.67,
+        "funding_crowding": "neutral",
+        "cross_exchange_price_spread_bps": 1.63,
+        "bitget_funding_rate": 3e-06
+      }
+    },
+    {
+      "symbol": "BNBUSDT",
+      "primary_exchange": "bitget",
+      "timeframes": {
+        "1h": {
+          "latest_bar_utc": "2026-12-25T01:00:00+00:00",
+          "close": 463.57,
+          "ema20": 461.085319,
+          "ema50": 456.963119,
+          "rsi14": 58.06,
+          "atr14": 3.431035,
+          "atr_pct": 0.74,
+          "support_20bar": 455.76,
+          "resistance_20bar": 471.68,
+          "regime": "bullish_trend"
+        },
+        "4h": {
+          "latest_bar_utc": "2026-12-25T00:00:00+00:00",
+          "close": 463.57,
+          "ema20": 454.82008,
+          "ema50": 450.205162,
+          "rsi14": 60.12,
+          "atr14": 7.660858,
+          "atr_pct": 1.653,
+          "support_20bar": 434.58,
+          "resistance_20bar": 471.89,
+          "regime": "bullish_trend"
+        },
+        "1d": {
+          "latest_bar_utc": "2026-12-25T00:00:00+00:00",
+          "close": 463.57,
+          "ema20": 463.293623,
+          "ema50": 524.158168,
+          "rsi14": 44.95,
+          "atr14": 22.148403,
+          "atr_pct": 4.778,
+          "support_20bar": 415.71,
+          "resistance_20bar": 471.89,
+          "regime": "ranging_or_transition"
+        }
+      },
+      "derivatives": {
+        "total_oi_4exchanges_usd": 259798251.47,
+        "mean_annualized_funding_pct": 3.26,
+        "funding_crowding": "neutral",
+        "cross_exchange_price_spread_bps": 5.93,
+        "bitget_funding_rate": 6.3e-05
+      }
+    },
+    {
+      "symbol": "XRPUSDT",
+      "primary_exchange": "bitget",
+      "timeframes": {
+        "1h": {
+          "latest_bar_utc": "2026-12-25T01:00:00+00:00",
+          "close": 0.814,
+          "ema20": 0.800426,
+          "ema50": 0.786675,
+          "rsi14": 66.22,
+          "atr14": 0.00867,
+          "atr_pct": 1.065,
+          "support_20bar": 0.7836,
+          "resistance_20bar": 0.8258,
+          "regime": "bullish_trend"
+        },
+        "4h": {
+          "latest_bar_utc": "2026-12-25T00:00:00+00:00",
+          "close": 0.8139,
+          "ema20": 0.78354,
+          "ema50": 0.776027,
+          "rsi14": 63.29,
+          "atr14": 0.017028,
+          "atr_pct": 2.092,
+          "support_20bar": 0.7349,
+          "resistance_20bar": 0.8258,
+          "regime": "bullish_trend"
+        },
+        "1d": {
+          "latest_bar_utc": "2026-12-25T00:00:00+00:00",
+          "close": 0.8139,
+          "ema20": 0.798778,
+          "ema50": 0.907046,
+          "rsi14": 48.8,
+          "atr14": 0.043821,
+          "atr_pct": 5.384,
+          "support_20bar": 0.7147,
+          "resistance_20bar": 0.8341,
+          "regime": "ranging_or_transition"
+        }
+      },
+      "derivatives": {
+        "total_oi_4exchanges_usd": 507845370.53,
+        "mean_annualized_funding_pct": 10.57,
+        "funding_crowding": "neutral",
+        "cross_exchange_price_spread_bps": 2.64,
+        "bitget_funding_rate": 0.0001
+      }
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "primary_exchange": "bitget",
+      "timeframes": {
+        "1h": {
+          "latest_bar_utc": "2026-12-25T01:00:00+00:00",
+          "close": 0.05008,
+          "ema20": 0.049988,
+          "ema50": 0.049684,
+          "rsi14": 52.42,
+          "atr14": 0.000495,
+          "atr_pct": 0.989,
+          "support_20bar": 0.04903,
+          "resistance_20bar": 0.05154,
+          "regime": "bullish_trend"
+        },
+        "4h": {
+          "latest_bar_utc": "2026-12-25T00:00:00+00:00",
+          "close": 0.05008,
+          "ema20": 0.049457,
+          "ema50": 0.048713,
+          "rsi14": 55.26,
+          "atr14": 0.001156,
+          "atr_pct": 2.309,
+          "support_20bar": 0.04663,
+          "resistance_20bar": 0.0526,
+          "regime": "bullish_trend"
+        },
+        "1d": {
+          "latest_bar_utc": "2026-12-25T00:00:00+00:00",
+          "close": 0.05008,
+          "ema20": 0.049623,
+          "ema50": 0.056017,
+          "rsi14": 48.04,
+          "atr14": 0.00311,
+          "atr_pct": 6.209,
+          "support_20bar": 0.04254,
+          "resistance_20bar": 0.0526,
+          "regime": "ranging_or_transition"
+        }
+      },
+      "derivatives": {
+        "total_oi_4exchanges_usd": 269731221.76,
+        "mean_annualized_funding_pct": 10.08,
+        "funding_crowding": "neutral",
+        "cross_exchange_price_spread_bps": 5.99,
+        "bitget_funding_rate": 0.0001
+      }
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "primary_exchange": "bitget",
+      "timeframes": {
+        "1h": {
+          "latest_bar_utc": "2026-12-25T01:00:00+00:00",
+          "close": 70.113,
+          "ema20": 69.288689,
+          "ema50": 68.368681,
+          "rsi14": 62.14,
+          "atr14": 0.799938,
+          "atr_pct": 1.141,
+          "support_20bar": 68.098,
+          "resistance_20bar": 70.952,
+          "regime": "bullish_trend"
+        },
+        "4h": {
+          "latest_bar_utc": "2026-12-25T00:00:00+00:00",
+          "close": 70.113,
+          "ema20": 67.891501,
+          "ema50": 66.28938,
+          "rsi14": 63.31,
+          "atr14": 1.694243,
+          "atr_pct": 2.416,
+          "support_20bar": 63.377,
+          "resistance_20bar": 70.952,
+          "regime": "bullish_trend"
+        },
+        "1d": {
+          "latest_bar_utc": "2026-12-25T00:00:00+00:00",
+          "close": 70.113,
+          "ema20": 65.660239,
+          "ema50": 67.700699,
+          "rsi14": 59.55,
+          "atr14": 4.202447,
+          "atr_pct": 5.994,
+          "support_20bar": 57.178,
+          "resistance_20bar": 70.952,
+          "regime": "ranging_or_transition"
+        }
+      },
+      "derivatives": {
+        "total_oi_4exchanges_usd": 1882511574.45,
+        "mean_annualized_funding_pct": 8.09,
+        "funding_crowding": "neutral",
+        "cross_exchange_price_spread_bps": 4.07,
+        "bitget_funding_rate": 5e-05
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "primary_exchange": "bitget",
+      "timeframes": {
+        "1h": {
+          "latest_bar_utc": "2026-12-25T01:00:00+00:00",
+          "close": 33.285,
+          "ema20": 33.215308,
+          "ema50": 32.214703,
+          "rsi14": 55.25,
+          "atr14": 0.519877,
+          "atr_pct": 1.562,
+          "support_20bar": 32.246,
+          "resistance_20bar": 34.558,
+          "regime": "bullish_trend"
+        },
+        "4h": {
+          "latest_bar_utc": "2026-12-25T00:00:00+00:00",
+          "close": 33.285,
+          "ema20": 31.618258,
+          "ema50": 29.501757,
+          "rsi14": 64.75,
+          "atr14": 1.135439,
+          "atr_pct": 3.411,
+          "support_20bar": 28.25,
+          "resistance_20bar": 34.558,
+          "regime": "bullish_trend"
+        },
+        "1d": {
+          "latest_bar_utc": "2026-12-25T00:00:00+00:00",
+          "close": 33.29,
+          "ema20": 27.755532,
+          "ema50": 25.635783,
+          "rsi14": 68.42,
+          "atr14": 2.698714,
+          "atr_pct": 8.107,
+          "support_20bar": 20.403,
+          "resistance_20bar": 34.558,
+          "regime": "bullish_trend"
+        }
+      },
+      "derivatives": {
+        "total_oi_4exchanges_usd": 120549579.84,
+        "mean_annualized_funding_pct": 6.85,
+        "funding_crowding": "neutral",
+        "cross_exchange_price_spread_bps": 8.72,
+        "bitget_funding_rate": 5e-05
+      }
+    }
+  ]
+}

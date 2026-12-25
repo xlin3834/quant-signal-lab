@@ -1,0 +1,985 @@
+{
+  "fetched_at_utc": "2026-12-25T07:12:38.775163+00:00",
+  "note": "Public REST only. Forming candles dropped. No API keys.",
+  "klines": [
+    {
+      "exchange": "gate",
+      "symbol": "BTCUSDT",
+      "timeframe": "1h",
+      "rows": 1999,
+      "start_ms": 1790985600000,
+      "end_ms": 1798178400000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "BTCUSDT",
+      "timeframe": "4h",
+      "rows": 1999,
+      "start_ms": 1769385600000,
+      "end_ms": 1798156800000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "BTCUSDT",
+      "timeframe": "1d",
+      "rows": 1999,
+      "start_ms": 1625443200000,
+      "end_ms": 1798070400000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "ETHUSDT",
+      "timeframe": "1h",
+      "rows": 1999,
+      "start_ms": 1790985600000,
+      "end_ms": 1798178400000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "ETHUSDT",
+      "timeframe": "4h",
+      "rows": 1999,
+      "start_ms": 1769385600000,
+      "end_ms": 1798156800000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "ETHUSDT",
+      "timeframe": "1d",
+      "rows": 1999,
+      "start_ms": 1625443200000,
+      "end_ms": 1798070400000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "SOLUSDT",
+      "timeframe": "1h",
+      "rows": 1999,
+      "start_ms": 1790985600000,
+      "end_ms": 1798178400000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "SOLUSDT",
+      "timeframe": "4h",
+      "rows": 1999,
+      "start_ms": 1769385600000,
+      "end_ms": 1798156800000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "SOLUSDT",
+      "timeframe": "1d",
+      "rows": 1999,
+      "start_ms": 1625443200000,
+      "end_ms": 1798070400000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "BNBUSDT",
+      "timeframe": "1h",
+      "rows": 1999,
+      "start_ms": 1790985600000,
+      "end_ms": 1798178400000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "BNBUSDT",
+      "timeframe": "4h",
+      "rows": 1999,
+      "start_ms": 1769385600000,
+      "end_ms": 1798156800000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "BNBUSDT",
+      "timeframe": "1d",
+      "rows": 1999,
+      "start_ms": 1625443200000,
+      "end_ms": 1798070400000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "XRPUSDT",
+      "timeframe": "1h",
+      "rows": 1999,
+      "start_ms": 1790985600000,
+      "end_ms": 1798178400000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "XRPUSDT",
+      "timeframe": "4h",
+      "rows": 1999,
+      "start_ms": 1769385600000,
+      "end_ms": 1798156800000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "XRPUSDT",
+      "timeframe": "1d",
+      "rows": 1999,
+      "start_ms": 1625443200000,
+      "end_ms": 1798070400000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "DOGEUSDT",
+      "timeframe": "1h",
+      "rows": 1999,
+      "start_ms": 1790985600000,
+      "end_ms": 1798178400000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "DOGEUSDT",
+      "timeframe": "4h",
+      "rows": 1999,
+      "start_ms": 1769385600000,
+      "end_ms": 1798156800000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "DOGEUSDT",
+      "timeframe": "1d",
+      "rows": 1999,
+      "start_ms": 1625443200000,
+      "end_ms": 1798070400000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "HYPEUSDT",
+      "timeframe": "1h",
+      "rows": 1999,
+      "start_ms": 1790985600000,
+      "end_ms": 1798178400000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "HYPEUSDT",
+      "timeframe": "4h",
+      "rows": 1999,
+      "start_ms": 1769385600000,
+      "end_ms": 1798156800000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "HYPEUSDT",
+      "timeframe": "1d",
+      "rows": 736,
+      "start_ms": 1734566400000,
+      "end_ms": 1798070400000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "VVVUSDT",
+      "timeframe": "1h",
+      "rows": 1999,
+      "start_ms": 1790985600000,
+      "end_ms": 1798178400000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "VVVUSDT",
+      "timeframe": "4h",
+      "rows": 1999,
+      "start_ms": 1769385600000,
+      "end_ms": 1798156800000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "gate",
+      "symbol": "VVVUSDT",
+      "timeframe": "1d",
+      "rows": 696,
+      "start_ms": 1738022400000,
+      "end_ms": 1798070400000,
+      "source": "gate public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "BTCUSDT",
+      "timeframe": "1h",
+      "rows": 2400,
+      "start_ms": 1789502400000,
+      "end_ms": 1798178400000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "BTCUSDT",
+      "timeframe": "4h",
+      "rows": 2400,
+      "start_ms": 1763452800000,
+      "end_ms": 1798156800000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "BTCUSDT",
+      "timeframe": "1d",
+      "rows": 90,
+      "start_ms": 1790352000000,
+      "end_ms": 1798041600000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "ETHUSDT",
+      "timeframe": "1h",
+      "rows": 2400,
+      "start_ms": 1789502400000,
+      "end_ms": 1798178400000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "ETHUSDT",
+      "timeframe": "4h",
+      "rows": 2400,
+      "start_ms": 1763452800000,
+      "end_ms": 1798156800000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "ETHUSDT",
+      "timeframe": "1d",
+      "rows": 90,
+      "start_ms": 1790352000000,
+      "end_ms": 1798041600000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "SOLUSDT",
+      "timeframe": "1h",
+      "rows": 2400,
+      "start_ms": 1789502400000,
+      "end_ms": 1798178400000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "SOLUSDT",
+      "timeframe": "4h",
+      "rows": 2400,
+      "start_ms": 1763452800000,
+      "end_ms": 1798156800000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "SOLUSDT",
+      "timeframe": "1d",
+      "rows": 90,
+      "start_ms": 1790352000000,
+      "end_ms": 1798041600000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "BNBUSDT",
+      "timeframe": "1h",
+      "rows": 2400,
+      "start_ms": 1789502400000,
+      "end_ms": 1798178400000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "BNBUSDT",
+      "timeframe": "4h",
+      "rows": 2400,
+      "start_ms": 1763452800000,
+      "end_ms": 1798156800000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "BNBUSDT",
+      "timeframe": "1d",
+      "rows": 90,
+      "start_ms": 1790352000000,
+      "end_ms": 1798041600000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "XRPUSDT",
+      "timeframe": "1h",
+      "rows": 2400,
+      "start_ms": 1789502400000,
+      "end_ms": 1798178400000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "XRPUSDT",
+      "timeframe": "4h",
+      "rows": 2400,
+      "start_ms": 1763452800000,
+      "end_ms": 1798156800000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "XRPUSDT",
+      "timeframe": "1d",
+      "rows": 90,
+      "start_ms": 1790352000000,
+      "end_ms": 1798041600000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "DOGEUSDT",
+      "timeframe": "1h",
+      "rows": 2400,
+      "start_ms": 1789502400000,
+      "end_ms": 1798178400000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "DOGEUSDT",
+      "timeframe": "4h",
+      "rows": 2400,
+      "start_ms": 1763452800000,
+      "end_ms": 1798156800000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "DOGEUSDT",
+      "timeframe": "1d",
+      "rows": 90,
+      "start_ms": 1790352000000,
+      "end_ms": 1798041600000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "HYPEUSDT",
+      "timeframe": "1h",
+      "rows": 2400,
+      "start_ms": 1789502400000,
+      "end_ms": 1798178400000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "HYPEUSDT",
+      "timeframe": "4h",
+      "rows": 2400,
+      "start_ms": 1763452800000,
+      "end_ms": 1798156800000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "HYPEUSDT",
+      "timeframe": "1d",
+      "rows": 90,
+      "start_ms": 1790352000000,
+      "end_ms": 1798041600000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "VVVUSDT",
+      "timeframe": "1h",
+      "rows": 2400,
+      "start_ms": 1789502400000,
+      "end_ms": 1798178400000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "VVVUSDT",
+      "timeframe": "4h",
+      "rows": 2400,
+      "start_ms": 1763452800000,
+      "end_ms": 1798156800000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "VVVUSDT",
+      "timeframe": "1d",
+      "rows": 90,
+      "start_ms": 1790352000000,
+      "end_ms": 1798041600000,
+      "source": "bitget public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BTCUSDT",
+      "timeframe": "1h",
+      "rows": 1499,
+      "start_ms": 1792785600000,
+      "end_ms": 1798178400000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BTCUSDT",
+      "timeframe": "4h",
+      "rows": 1499,
+      "start_ms": 1776585600000,
+      "end_ms": 1798156800000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BTCUSDT",
+      "timeframe": "1d",
+      "rows": 1499,
+      "start_ms": 1668614400000,
+      "end_ms": 1798041600000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "ETHUSDT",
+      "timeframe": "1h",
+      "rows": 1499,
+      "start_ms": 1792785600000,
+      "end_ms": 1798178400000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "ETHUSDT",
+      "timeframe": "4h",
+      "rows": 1499,
+      "start_ms": 1776585600000,
+      "end_ms": 1798156800000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "ETHUSDT",
+      "timeframe": "1d",
+      "rows": 1499,
+      "start_ms": 1668614400000,
+      "end_ms": 1798041600000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "SOLUSDT",
+      "timeframe": "1h",
+      "rows": 1499,
+      "start_ms": 1792785600000,
+      "end_ms": 1798178400000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "SOLUSDT",
+      "timeframe": "4h",
+      "rows": 1499,
+      "start_ms": 1776585600000,
+      "end_ms": 1798156800000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "SOLUSDT",
+      "timeframe": "1d",
+      "rows": 1499,
+      "start_ms": 1668614400000,
+      "end_ms": 1798041600000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BNBUSDT",
+      "timeframe": "1h",
+      "rows": 1499,
+      "start_ms": 1792785600000,
+      "end_ms": 1798178400000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BNBUSDT",
+      "timeframe": "4h",
+      "rows": 1499,
+      "start_ms": 1776585600000,
+      "end_ms": 1798156800000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BNBUSDT",
+      "timeframe": "1d",
+      "rows": 1463,
+      "start_ms": 1671724800000,
+      "end_ms": 1798041600000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "XRPUSDT",
+      "timeframe": "1h",
+      "rows": 1499,
+      "start_ms": 1792785600000,
+      "end_ms": 1798178400000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "XRPUSDT",
+      "timeframe": "4h",
+      "rows": 1499,
+      "start_ms": 1776585600000,
+      "end_ms": 1798156800000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "XRPUSDT",
+      "timeframe": "1d",
+      "rows": 1499,
+      "start_ms": 1668614400000,
+      "end_ms": 1798041600000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "DOGEUSDT",
+      "timeframe": "1h",
+      "rows": 1499,
+      "start_ms": 1792785600000,
+      "end_ms": 1798178400000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "DOGEUSDT",
+      "timeframe": "4h",
+      "rows": 1499,
+      "start_ms": 1776585600000,
+      "end_ms": 1798156800000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "DOGEUSDT",
+      "timeframe": "1d",
+      "rows": 1499,
+      "start_ms": 1668614400000,
+      "end_ms": 1798041600000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "HYPEUSDT",
+      "timeframe": "1h",
+      "rows": 1499,
+      "start_ms": 1792785600000,
+      "end_ms": 1798178400000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "HYPEUSDT",
+      "timeframe": "4h",
+      "rows": 1499,
+      "start_ms": 1776585600000,
+      "end_ms": 1798156800000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "HYPEUSDT",
+      "timeframe": "1d",
+      "rows": 672,
+      "start_ms": 1740067200000,
+      "end_ms": 1798041600000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "VVVUSDT",
+      "timeframe": "1h",
+      "rows": 1499,
+      "start_ms": 1792785600000,
+      "end_ms": 1798178400000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "VVVUSDT",
+      "timeframe": "4h",
+      "rows": 1050,
+      "start_ms": 1783051200000,
+      "end_ms": 1798156800000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "VVVUSDT",
+      "timeframe": "1d",
+      "rows": 175,
+      "start_ms": 1783008000000,
+      "end_ms": 1798041600000,
+      "source": "okx public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "BTCUSDT",
+      "timeframe": "1h",
+      "rows": 2000,
+      "start_ms": 1790982000000,
+      "end_ms": 1798178400000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "BTCUSDT",
+      "timeframe": "4h",
+      "rows": 2000,
+      "start_ms": 1769371200000,
+      "end_ms": 1798156800000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "BTCUSDT",
+      "timeframe": "1d",
+      "rows": 800,
+      "start_ms": 1729036800000,
+      "end_ms": 1798070400000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "ETHUSDT",
+      "timeframe": "1h",
+      "rows": 2000,
+      "start_ms": 1790982000000,
+      "end_ms": 1798178400000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "ETHUSDT",
+      "timeframe": "4h",
+      "rows": 2000,
+      "start_ms": 1769371200000,
+      "end_ms": 1798156800000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "ETHUSDT",
+      "timeframe": "1d",
+      "rows": 800,
+      "start_ms": 1729036800000,
+      "end_ms": 1798070400000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "SOLUSDT",
+      "timeframe": "1h",
+      "rows": 2000,
+      "start_ms": 1790982000000,
+      "end_ms": 1798178400000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "SOLUSDT",
+      "timeframe": "4h",
+      "rows": 2000,
+      "start_ms": 1769371200000,
+      "end_ms": 1798156800000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "SOLUSDT",
+      "timeframe": "1d",
+      "rows": 800,
+      "start_ms": 1729036800000,
+      "end_ms": 1798070400000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "BNBUSDT",
+      "timeframe": "1h",
+      "rows": 2000,
+      "start_ms": 1790982000000,
+      "end_ms": 1798178400000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "BNBUSDT",
+      "timeframe": "4h",
+      "rows": 2000,
+      "start_ms": 1769371200000,
+      "end_ms": 1798156800000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "BNBUSDT",
+      "timeframe": "1d",
+      "rows": 800,
+      "start_ms": 1729036800000,
+      "end_ms": 1798070400000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "XRPUSDT",
+      "timeframe": "1h",
+      "rows": 2000,
+      "start_ms": 1790982000000,
+      "end_ms": 1798178400000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "XRPUSDT",
+      "timeframe": "4h",
+      "rows": 2000,
+      "start_ms": 1769371200000,
+      "end_ms": 1798156800000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "XRPUSDT",
+      "timeframe": "1d",
+      "rows": 800,
+      "start_ms": 1729036800000,
+      "end_ms": 1798070400000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "DOGEUSDT",
+      "timeframe": "1h",
+      "rows": 2000,
+      "start_ms": 1790982000000,
+      "end_ms": 1798178400000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "DOGEUSDT",
+      "timeframe": "4h",
+      "rows": 2000,
+      "start_ms": 1769371200000,
+      "end_ms": 1798156800000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "DOGEUSDT",
+      "timeframe": "1d",
+      "rows": 800,
+      "start_ms": 1729036800000,
+      "end_ms": 1798070400000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "HYPEUSDT",
+      "timeframe": "1h",
+      "rows": 2000,
+      "start_ms": 1790982000000,
+      "end_ms": 1798178400000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "HYPEUSDT",
+      "timeframe": "4h",
+      "rows": 2000,
+      "start_ms": 1769371200000,
+      "end_ms": 1798156800000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "HYPEUSDT",
+      "timeframe": "1d",
+      "rows": 750,
+      "start_ms": 1733356800000,
+      "end_ms": 1798070400000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "VVVUSDT",
+      "timeframe": "1h",
+      "rows": 2000,
+      "start_ms": 1790982000000,
+      "end_ms": 1798178400000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "VVVUSDT",
+      "timeframe": "4h",
+      "rows": 2000,
+      "start_ms": 1769371200000,
+      "end_ms": 1798156800000,
+      "source": "hyperliquid public REST"
+    },
+    {
+      "exchange": "hyperliquid",
+      "symbol": "VVVUSDT",
+      "timeframe": "1d",
+      "rows": 696,
+      "start_ms": 1738022400000,
+      "end_ms": 1798070400000,
+      "source": "hyperliquid public REST"
+    }
+  ],
+  "funding": [
+    {
+      "exchange": "bitget",
+      "symbol": "BTCUSDT",
+      "rows": 270,
+      "start_ms": 1790409600000,
+      "end_ms": 1798156800000
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BTCUSDT",
+      "rows": 281,
+      "start_ms": 1790092800000,
+      "end_ms": 1798156800000
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "ETHUSDT",
+      "rows": 270,
+      "start_ms": 1790409600000,
+      "end_ms": 1798156800000
+    },
+    {
+      "exchange": "okx",
+      "symbol": "ETHUSDT",
+      "rows": 281,
+      "start_ms": 1790092800000,
+      "end_ms": 1798156800000
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "SOLUSDT",
+      "rows": 270,
+      "start_ms": 1790409600000,
+      "end_ms": 1798156800000
+    },
+    {
+      "exchange": "okx",
+      "symbol": "SOLUSDT",
+      "rows": 281,
+      "start_ms": 1790092800000,
+      "end_ms": 1798156800000
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "BNBUSDT",
+      "rows": 270,
+      "start_ms": 1790409600000,
+      "end_ms": 1798156800000
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BNBUSDT",
+      "rows": 281,
+      "start_ms": 1790092800000,
+      "end_ms": 1798156800000
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "XRPUSDT",
+      "rows": 270,
+      "start_ms": 1790409600000,
+      "end_ms": 1798156800000
+    },
+    {
+      "exchange": "okx",
+      "symbol": "XRPUSDT",
+      "rows": 281,
+      "start_ms": 1790092800000,
+      "end_ms": 1798156800000
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "DOGEUSDT",
+      "rows": 270,
+      "start_ms": 1790409600000,
+      "end_ms": 1798156800000
+    },
+    {
+      "exchange": "okx",
+      "symbol": "DOGEUSDT",
+      "rows": 281,
+      "start_ms": 1790092800000,
+      "end_ms": 1798156800000
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "HYPEUSDT",
+      "rows": 540,
+      "start_ms": 1790409600000,
+      "end_ms": 1798171200000
+    },
+    {
+      "exchange": "okx",
+      "symbol": "HYPEUSDT",
+      "rows": 281,
+      "start_ms": 1790092800000,
+      "end_ms": 1798156800000
+    },
+    {
+      "exchange": "bitget",
+      "symbol": "VVVUSDT",
+      "rows": 540,
+      "start_ms": 1790409600000,
+      "end_ms": 1798171200000
+    },
+    {
+      "exchange": "okx",
+      "symbol": "VVVUSDT",
+      "rows": 563,
+      "start_ms": 1790078400000,
+      "end_ms": 1798171200000
+    }
+  ],
+  "errors": []
+}

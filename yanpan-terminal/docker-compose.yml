@@ -1,0 +1,15 @@
+services:
+  yanpan:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      DATA_DIR: /data
+      PORT: "8080"
+      ENABLE_LIVE_REFRESH: "1"
+    volumes:
+      - yanpan-data:/data
+    restart: unless-stopped
+
+volumes:
+  yanpan-data:
