@@ -12,6 +12,7 @@ const PAGES = [
   ["alerts", "提醒中心"],
   ["monitor", "实盘监控"],
   ["settings", "指标设置"],
+  ["datacenter", "数据中心"],
 ];
 
 const EXCHANGES = [
@@ -132,8 +133,16 @@ function paintChrome() {
     alerts: "六种收盘交叉 · 免费网页会休眠",
     monitor: "Hyperliquid 公开数据",
     settings: "五种预设 · 五个参数模块",
+    datacenter: "本地库做实时分析 · Drive 只做归档",
   };
   context.textContent = titles[state.page] || "";
+  const heading = document.querySelector("h1");
+  if (heading) heading.textContent = state.page === "datacenter" ? "数据中心" : "市场工作台";
+  document.querySelectorAll("aside [data-go]").forEach((button) => {
+    const active = button.dataset.go === "overview" ? state.page !== "datacenter" : button.dataset.go === state.page;
+    button.classList.toggle("side-active", active);
+    button.classList.toggle("ghost", !active);
+  });
   paintWatch();
 }
 
@@ -281,7 +290,67 @@ const renderers = {
     state.settings = data;
     return settingsPage(data);
   },
+  async datacenter() {
+    const data = await api("/api/datacenter/status");
+    return datacenterPage(data);
+  },
 };
+
+function datacenterPage(data) {
+  const drive = data.drive || {};
+  const folders = data.folders || {};
+  const folderRows = (folders.folders ? Object.values(folders.folders) : (folders.expected || [])).map((item) =>
+    `<tr><td>${esc(item.code || "")}</td><td>${esc(item.name || item.expected_name || "")}</td><td>${esc(item.id || "待连接后识别")}</td></tr>`
+  ).join("");
+  const sourceRows = (data.sources || []).map((item) =>
+    `<tr><td>${esc(item.source)}</td><td>${item.ok ? "可用" : "缺口或未接通"}</td><td>${esc(item.detail || "")}</td><td>${esc(item.checked_at || "—")}</td></tr>`
+  ).join("");
+  const coverageRows = Object.entries(data.coverage || {}).flatMap(([dataset, rows]) =>
+    (rows || []).map((row) => `<tr><td>${esc(dataset)}</td><td>${esc(row.exchange)}</td><td>${esc(row.symbol)}</td><td>${esc(row.timeframe)}</td><td>${esc(row.start_ts ?? "—")}</td><td>${esc(row.end_ts ?? "—")}</td><td>${esc(row.rows)}</td></tr>`)
+  ).join("");
+  const failRows = (data.failures || []).map((item) =>
+    `<tr><td>${esc(item.at)}</td><td>${esc(item.stage)}</td><td>${esc(item.target || "—")}</td><td>${esc(item.error)}</td><td>${esc(item.attempts)}</td></tr>`
+  ).join("");
+  const completeness = data.completeness == null ? "尚无索引" : `${(Number(data.completeness) * 100).toFixed(1)}%`;
+  return `
+    <section class="card stats">
+      <article class="card grow"><p class="meta">Google Drive 连接状态</p><div class="name">${esc(drive.status || "未知")}</div><p class="tiny">${esc(drive.account || "尚未授权")}</p></article>
+      <article class="card grow"><p class="meta">数据完整率</p><div class="name">${esc(completeness)}</div></article>
+      <article class="card grow"><p class="meta">文件数量</p><div class="name">${esc(data.file_count ?? 0)}</div></article>
+      <article class="card grow"><p class="meta">存储容量</p><div class="name">${esc(data.storage_label || "0 B")}</div></article>
+    </section>
+    <section class="card">
+      <h2>同步</h2>
+      <p>最近同步时间：${esc(data.last_sync_at || "尚未同步")}</p>
+      <p>下次同步时间：${esc(data.next_sync_at || "进程启动后按小时计划")}</p>
+      <div class="row">
+        <button class="primary" type="button" data-act="dc-sync">手动同步</button>
+        <button class="ghost" type="button" data-act="dc-connect">连接 Google Drive</button>
+        <label class="inline-check"><input id="dc-auto" type="checkbox" ${data.auto_sync ? "checked" : ""}> 自动同步</label>
+      </div>
+      <p class="hint" id="dc-note">${esc(state.dcNote || `${data.local_db || ""} ${data.render_note || ""}`)}</p>
+      ${drive.oauth_configured ? "" : `<p class="notice">服务器还没有配置 GOOGLE_CLIENT_ID、GOOGLE_CLIENT_SECRET 和 GOOGLE_REDIRECT_URI。本地入库仍可运行，但不会假装已经连上 Drive。</p>`}
+      ${drive.error ? `<p class="notice bad">${esc(drive.error)}</p>` : ""}
+    </section>
+    <section class="card">
+      <h2>数据来源</h2>
+      <div class="table-wrap"><table><thead><tr><th>来源</th><th>状态</th><th>说明</th><th>检查时间</th></tr></thead><tbody>${sourceRows || "<tr><td colspan=4>启动后写入真实接口检查结果。</td></tr>"}</tbody></table></div>
+    </section>
+    <section class="card">
+      <h2>数据覆盖范围</h2>
+      <p class="tiny">品种 ${(data.symbols || []).map(esc).join("、")}。时间戳为交易所毫秒。</p>
+      <div class="table-wrap"><table><thead><tr><th>数据集</th><th>交易所</th><th>标的</th><th>周期</th><th>起始</th><th>结束</th><th>行数</th></tr></thead><tbody>${coverageRows || "<tr><td colspan=7>本地库还没有覆盖记录。手动同步会拉取真实行情。</td></tr>"}</tbody></table></div>
+    </section>
+    <section class="card">
+      <h2>分类文件夹</h2>
+      <p class="tiny">只识别共享目录里已有的 10 个分类，不会新建目录。根目录 ${esc(drive.root_folder_id || "")}</p>
+      <div class="table-wrap"><table><thead><tr><th>编号</th><th>名称</th><th>文件夹 ID</th></tr></thead><tbody>${folderRows}</tbody></table></div>
+    </section>
+    <section class="card">
+      <h2>同步失败记录</h2>
+      <div class="table-wrap"><table><thead><tr><th>时间</th><th>阶段</th><th>对象</th><th>原因</th><th>尝试</th></tr></thead><tbody>${failRows || "<tr><td colspan=5>没有失败记录。</td></tr>"}</tbody></table></div>
+    </section>`;
+}
 
 function coreCards() {
   return `<div class="card"><h2>核心资产</h2><div class="split">${state.core.assets.map((asset) => {
@@ -826,6 +895,15 @@ async function runAction(name, source) {
   } else if (name === "environment") {
     const radar = await api("/api/radar?symbol=BTCUSDT");
     document.querySelector("#settings-note").textContent = `${radar.environment.regime}：${radar.environment.reason}。可以研究 ${radar.environment.suggestion}。自动切换：否。`;
+  } else if (name === "dc-sync") {
+    const note = document.querySelector("#dc-note");
+    if (note) note.textContent = "正在同步。本地会写入真实行情，已连接时再归档到 Drive。";
+    const result = await api("/api/datacenter/sync", {method: "POST"});
+    state.dcNote = result.note || "同步已完成。";
+    show("datacenter");
+  } else if (name === "dc-connect") {
+    const result = await api("/api/datacenter/oauth/start", {method: "POST"});
+    if (result.url) location.href = result.url;
   }
 }
 
@@ -854,6 +932,15 @@ document.body.addEventListener("change", (event) => {
     state.catalog.exchange = event.target.value;
     state.catalog.page = 1;
     show("catalog");
+  }
+  if (event.target.id === "dc-auto") {
+    api("/api/datacenter/auto", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({enabled: event.target.checked})})
+      .then(() => show("datacenter"))
+      .catch((error) => {
+        const note = document.querySelector("#dc-note");
+        if (note) note.textContent = error.message;
+        event.target.checked = !event.target.checked;
+      });
   }
 });
 

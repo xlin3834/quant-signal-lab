@@ -39,6 +39,7 @@ from workbench.research import (
     reference_position,
     run_backtest,
 )
+from workbench.datacenter.routes import register as register_datacenter
 from workbench.store import (
     WorkbenchError,
     apply_named_preset,
@@ -278,6 +279,8 @@ def create_app():
     @app.get("/sw.js")
     def service_worker():
         return FileResponse(STATIC / "sw.js", media_type="application/javascript")
+
+    register_datacenter(app)
 
     app.mount("/static", StaticFiles(directory=STATIC), name="static")
     return app

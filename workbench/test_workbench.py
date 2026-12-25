@@ -8,6 +8,7 @@ import unittest
 from pathlib import Path
 
 os.environ.setdefault("QSL_DISABLE_FEED", "1")
+os.environ.setdefault("QSL_DISABLE_DATACENTER", "1")
 
 from fastapi.testclient import TestClient
 

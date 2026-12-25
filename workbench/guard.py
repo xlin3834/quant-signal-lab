@@ -12,7 +12,7 @@ import os
 import time
 from threading import Lock
 
-WRITE_PREFIXES = ("/api/settings", "/api/presets")
+WRITE_PREFIXES = ("/api/settings", "/api/presets", "/api/datacenter")
 WRITE_METHODS = {"POST", "PUT", "PATCH", "DELETE"}
 
 
