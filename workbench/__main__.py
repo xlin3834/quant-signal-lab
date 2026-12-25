@@ -37,6 +37,7 @@ def main():
     print(f"监听 {host}:{port}。PORT 环境变量优先于 8787。")
     print("研究模拟页面。不下单，不收集交易密钥。不要把这个进程当成现有 Streamlit 生产站点。")
     Thread(target=_warm_feed, daemon=True).start()
+    Thread(target=_start_datacenter, daemon=True).start()
     uvicorn.run(app, host=host, port=port, log_level="info")
 
 
@@ -45,6 +46,15 @@ def _warm_feed():
 
     try:
         get_feed()
+    except Exception:
+        return
+
+
+def _start_datacenter():
+    from workbench.datacenter.runtime import start_background
+
+    try:
+        start_background()
     except Exception:
         return
 

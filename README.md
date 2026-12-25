@@ -34,6 +34,7 @@ cd quant_signal_lab_online && python -m unittest
 - 回测要手动开始。短样本和 2026-11-26 的存档分开标注。规则是已收盘信号、下一根开盘成交、同一根先止损，并按时间做样本内/外分割。
 - 主动提醒只有六种收盘确认的 EMA 与布林中轨交叉。旧的 EMA9×EMA20、80 分候选、趋势切换、RSI 背驰和支撑压力提醒已归档，默认不显示、不推送。收藏自动加入监控，可以按品种暂停。名单存在这个部署的服务器上，刷新后还在。免费 Render 网页空闲会休眠，关页后不能保证继续监控。常驻检查要另跑 `python -m workbench.monitor_worker`。邮箱和 Telegram 只读服务端环境变量，没有密钥时测试会写明未发送。
 - 「实盘监控」读的是 Hyperliquid 公开排行榜和公开地址，不是使用者自己的交易所账户。没有官方 displayName 时写「未公开昵称」。排行榜账户价值和永续权益分开。最大回撤、交易次数、胜率没有官方字段时写「暂无数据」。默认按 30 日收益率排序。
+- 「数据中心」把 Bitget USDT 永续的 K 线、成交、订单簿、订单流、持仓量和资金费率写入本地 SQLite。实时分析读本地库，不把 Google Drive 当作行情源。每小时增量归档，每天写信号、模拟/回测统计和质量报告。分类目录只识别共享文件夹里已有的 10 个子目录，不会新建。Bitget 公开 REST 没有强平历史时只记录缺口；OKX 公开强平单独标记为 okx。币安接口在部分环境会受限，不会用其他交易所冒充币安。
 
 ## 还没有、也不要假装已经有
 
@@ -43,6 +44,19 @@ cd quant_signal_lab_online && python -m unittest
 - 现货、CFD、以及其他交易所（币安、OKX、WEEX）的实时簿。这些入口会说明未接通，不用 Bitget 合约冒充。
 
 已保存的五项权重会进入评分。原预设默认仍是 30/20/20/15/15。研究档位「超短线 / 激进 / 平衡 / 稳健初始 / 保守」另外保留，不替换敏捷、均衡、稳健、震荡和自定义。八因子里没有单独算出来的三项不计入分数。4 小时和 1 小时方向只作背景，不再单独否决低周期结论。主图默认画 EMA7（黄）、EMA10（蓝）、EMA120（紫）和 BOLL(18,2)。中轨是收盘价的 18 周期简单均线。EMA120 穿越只报告方向，不是开仓指令。市场扫描按所选市场的 24 小时成交额取前 20，不混单位。XAUUSDT、XAGUSDT 若能画出，标成 Bitget 代币化贵金属永续，不代替现货黄金。实盘监控读的是 Hyperliquid 公开持仓，不是用户自己的 Bitget 账户。页面上的传输、中位和 P95 只来自当前连接的实测样本。
+
+## Google Drive 数据中心
+
+共享根目录 ID 默认是 `19PDv_dGc7IOTmKIkFOgqjnG0ItDZ6DwM`。连接使用 Google Drive API 和 OAuth 2.0 授权码流程。需要在 Google Cloud 创建 OAuth 客户端，并在服务器设置这些环境变量（只写名称，不要把值提交进仓库）：
+
+- `GOOGLE_CLIENT_ID`
+- `GOOGLE_CLIENT_SECRET`
+- `GOOGLE_REDIRECT_URI`：本地可用 `http://127.0.0.1:8787/api/datacenter/oauth/callback`，线上必须是 `https://signal-lab-workbench.onrender.com/api/datacenter/oauth/callback`
+- 可选 `GOOGLE_DRIVE_ROOT_FOLDER_ID`
+
+授权范围是 `https://www.googleapis.com/auth/drive`，因为要写入用户已经建好的分类目录。`drive.file` 只能碰本应用自己创建的文件，无法稳定写入这些现成文件夹。刷新令牌只存在服务器本地 `QSL_GOOGLE_TOKEN_PATH` 或数据目录下的密钥文件，权限 600，不上传 Drive，不写进 git。上传前会拦截 API 密钥、钱包私钥、访问令牌和其他凭证。
+
+Render 免费磁盘是临时的，重新部署会丢掉本地库和令牌。休眠期间也不能保证整点同步。这一页的手动同步和自动同步开关，在公网部署上与设置写入使用同一套 `QSL_ADMIN_TOKEN` 规则。
 
 ## 设置写入
 
